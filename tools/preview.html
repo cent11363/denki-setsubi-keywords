@@ -1,0 +1,5 @@
+<!DOCTYPE html><meta charset="utf-8"><title>図解一覧（開発用）</title><link rel="stylesheet" href="../css/style.css"><style>body{overflow:auto}#o{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:8px}.stage{font-size:12px}</style><div id="o"></div>
+<script src="../js/sources.js"></script><script src="../js/data-1.js"></script><script src="../js/data-2.js"></script><script src="../js/data-3.js"></script><script src="../js/data-4.js"></script><script src="../js/diagrams.js"></script><script src="../js/diagrams-2.js"></script>
+<script>// ?p=0..n で12点ずつ、?alt=1 で選択肢の最後の状態を表示
+const u=new URLSearchParams(location.search),p=+(u.get('p')||0),alt=u.get('alt'),seen={};ENTRIES.forEach(e=>seen[e.g.split(':')[0]]??=e.g);let L=Object.values(seen);if(alt)L=L.filter(g=>DIAGRAMS[g.split(':')[0]].ctl.length);
+document.getElementById('o').innerHTML=L.slice(p*12,p*12+12).map(g=>{const [d,...a]=g.split(':'),D=DIAGRAMS[d],s={};D.ctl.forEach(c=>s[c.k]=alt?(c.type==='seg'?c.opts[(c.opts.findIndex(o=>o[0]===c.v)+1)%c.opts.length][0]:alt==='2'?c.min:c.max):c.v);return `<div class="stage">${d}${DG.wrap(D.svg(s,a.join(':')),d)}</div>`}).join('')</script>

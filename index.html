@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>電気設備キーワード図解｜技術士第二次試験</title>
+<meta name="description" content="技術士第二次試験（電気電子部門・電気設備）のキーワードを、動く図解と建築電気設備の設計・施工管理の視点で学べるページ。">
+<meta property="og:title" content="電気設備キーワード図解">
+<meta property="og:description" content="技術士第二次試験 電気電子部門・電気設備。123項目を動く図解で学ぶ。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f46c4">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="電気設備図解">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f46c4'/%3E%3Cpath d='M18 4L7 18h7l-2 10 12-15h-8z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#list">キーワード一覧へ</a>
+<header class="hero">
+  <div class="hero-in">
+    <div class="lead">
+      <p class="exam">技術士第二次試験　電気電子部門・電気設備</p>
+      <h1>建物の中を歩いて覚える、電気設備キーワード</h1>
+      <p class="intro">過去の出題をもとにした<b id="n-all"></b>項目を、動く図解と設計・施工管理の視点で学べます。建物の気になる場所を押してください。</p>
+      <dl class="stat">
+        <div><dt>筆記試験（2027年7月19日）まで</dt><dd id="days"></dd></div>
+        <div><dt>習得した項目</dt><dd id="prog"></dd></div>
+      </dl>
+      <div class="cta"><a class="btn main" href="#list">一覧を見る</a><button class="btn" id="rand" type="button">ランダムに1語</button></div>
+    </div>
+    <div class="building" id="building"></div>
+  </div>
+</header>
+<div class="bar" id="bar"><div class="bar-in">
+  <label class="find"><span class="vh">キーワード検索</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg><input id="q" type="search" placeholder="用語・よみ・本文を検索" autocomplete="off" enterkeyhint="search"></label>
+  <label class="sel"><span class="vh">年度</span><select id="fy"><option value="">すべての年度</option></select></label>
+  <label class="sel"><span class="vh">学習状況</span><select id="fs"><option value="">すべての状況</option><option value="0">未学習</option><option value="1">学習中</option><option value="2">習得</option></select></label>
+  <label class="chk"><input type="checkbox" id="hide">要約を隠す</label>
+</div><nav class="cats" id="cats" aria-label="分野"></nav></div>
+<main id="list">
+  <p class="count" id="count" role="status"></p>
+  <div id="groups"></div>
+  <p class="none" id="none" hidden>条件に合うキーワードがありません。<button type="button" class="btn" id="reset">条件を解除</button></p>
+</main>
+<footer><div>
+  <h2>このページについて</h2>
+  <p>キーワードの選定には<a href="https://kmkm-study.com/home/pe/pe-hikkishiken/pe-keyword-denkidenshi/" target="_blank" rel="noopener">KmKmの学習支援サイト「電気電子部門のキーワード一覧」</a>の「電気設備」全年度と「必須科目Ⅰ」を参照し、重複を統合しました。年度の表示は、同一覧への掲載年度です。解説文と図解は、本サイトで独自に作成しています。</p>
+  <p>法令・基準・制度の数値は2026年12月時点で整理したものです。図中の一部の数値は、傾向を示すための説明用モデルです。答案に用いる前に、省令・告示・規格などの原典で最新の内容を確認してください。</p>
+  <p class="refs">主な参照先：<a href="https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1413547_00010.htm" target="_blank" rel="noopener">令和9年度 第二次試験の実施（文部科学省）</a>、<a href="https://www.mlit.go.jp/common/001965295.pdf" target="_blank" rel="noopener">非住宅の省エネ基準（国土交通省）</a>、<a href="https://www.jema-net.or.jp/engineering/transformer/evefa20000001a7s-att/FAQ_topruunertransformer2026.pdf" target="_blank" rel="noopener">2026トップランナー変圧器（JEMA）</a>、<a href="https://www.mlit.go.jp/jutakukentiku/build/content/001881579.pdf" target="_blank" rel="noopener">避雷設備の告示改正（国土交通省）</a>、<a href="https://www.city.sendai.jp/yobo-shido/chikudenchi.html" target="_blank" rel="noopener">蓄電池設備の基準改正（仙台市）</a>、<a href="https://www.env.go.jp/chemi/tmms/lamp.html" target="_blank" rel="noopener">蛍光ランプの規制（環境省）</a>、<a href="https://www.enecho.meti.go.jp/about/special/johoteikyo/data_center2026.html" target="_blank" rel="noopener">データセンターの省エネ（資源エネルギー庁）</a>、<a href="https://www.env.go.jp/earth/zeb/detail/01.html" target="_blank" rel="noopener">ZEBの定義（環境省）</a>、<a href="https://www.mlit.go.jp/sogoseisaku/maintenance/02research/02_01.html" target="_blank" rel="noopener">社会資本の老朽化（国土交通省）</a></p>
+  <p>学習状況は、お使いの端末のブラウザ内だけに保存されます。</p>
+</div></footer>
+<dialog id="dlg" aria-labelledby="d-t"><div class="sheet" id="sheet"></div></dialog>
+<noscript><p style="padding:24px">このページの表示にはJavaScriptが必要です。</p></noscript>
+<script src="js/sources.js"></script><script src="js/data-1.js"></script><script src="js/data-2.js"></script><script src="js/data-3.js"></script><script src="js/data-4.js"></script>
+<script src="js/diagrams.js"></script><script src="js/diagrams-2.js"></script><script src="js/app.js"></script>
+</body>
+</html>

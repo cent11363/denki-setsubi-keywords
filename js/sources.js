@@ -1,0 +1,25 @@
+// 出典ページのキーワード → 本サイトの項目ID（年度別）。年度キー: 8=令和8 … 1=令和元, 0=平成30以前
+// 出典: https://kmkm-study.com/home/pe/pe-hikkishiken/pe-keyword-denkidenshi/
+window.SOURCES = {
+  setsubi: {
+    8: { '太陽光パネルの種類（シリコン系、化合物系）':'pv-cell','高圧CVケーブル':'cv-cable','伝導妨害波':'conducted-emi','超高感度煙監視システム':'aspirating','無線中継所':'relay-station','雷害':'lightning','受変電設備の更新':'renewal','エネルギーコストの急騰':'energy-cost','デジタル技術導入の障害':'dx-barrier','運転停止を伴うインフラ設備の更新':'renewal' },
+    7: { '定置型蓄電池':'bess','鉛蓄電池':'lead-acid','リチウムイオン電池':'li-ion','高圧変圧器':'transformer','電気機器の接地方式':'grounding','接地極の埋設':'electrode','光ファイバー':'fiber','伝送原理':'fiber','メタル通信':'metal-com','照明制御システム':'light-control','点灯制御方式':'light-control','地球温暖化':'warming','脱炭素化':'decarbon','ZEB':'zeb','ZEB Ready':'zeb','再生可能エネルギー':'renewables','製品ライフサイクル':'lifecycle','メガソーラー設備':'mega-solar','電気事業法':'jigyoho','自家用電気工作物':'jigyoho','電気主任技術者':'chief-engineer','技術者不足':'engineer-shortage','少子高齢化':'population','人口減少':'population','都市部への一極集中':'depopulation','地方の過疎化':'depopulation','過疎地の社会インフラ':'depopulation' },
+    6: { '絶縁性能試験':'withstand','アナログとデジタルの技術的違い':'analog-digital','RS232C':'rs485','RS485':'rs485','変圧器':'transformer','励磁突入電流':'inrush','ガスセンサ':'gas-sensor','メガソーラ発電所':'mega-solar','パワーコンディショナ':'pcs','デジタルインフラ':'digital-infra','データセンター':'datacenter','SDGs（17の持続可能な開発目標）':'sdgs','受変電設備':'substation','大震災':'disaster','集中豪雨':'disaster','防災拠点':'bosai-base','市庁舎の建設計画':'bosai-base' },
+    5: { '無停電電源装置（UPS）':'ups','ビル自動管理制御システム（BACS）':'bacs','BACnet':'bacnet','雷害対策':'lightning','単独運転防止':'islanding','単独運転検出':'islanding','データセンター':'datacenter','サーバールーム':'datacenter','漏電遮断器':'elcb','絶縁抵抗測定':'megger','太陽光発電':'pv','スマートコミュニティ':'smart-community','エネルギーマネジメント':'energy-mgmt','超高齢社会':'population' },
+    4: { '発電機、電動機':'motor','燃料電池':'fuel-cell','火災感知器':'fire-detector','入退室管理システム':'access-control','電気設備の維持・管理・更新':'maintenance','鉄道のターミナル駅拡張プロジェクト':'station','防災':'bosai-base','労働生産性の向上':'productivity','都市機能の充実':'redevelopment','多極分散型国土':'depopulation','気象災害':'disaster','温室効果ガス':'warming','地域脱炭素への移行、実現':'decarbon' },
+    3: { '高調波抑制':'harmonics','インバータ、コンバータ':'inverter','非常電源、予備電源':'emergency-power','屋外監視カメラ':'camera','各種ケーブル（CVT、CV etc）':'cable-types','環境配慮導体サイズ設計（ECSO）':'ecso','浸水対策':'flood','オフィスの電気設備':'office','老朽化した電気設備の更新':'renewal','人口減少':'population','生産性向上':'productivity','建設業界の魅力向上':'productivity','オフィスにおける従業員の健康問題':'office' },
+    2: { '高圧CVケーブル':'cv-cable','高圧CVケーブルのオンライン診断技術':'cable-diag','遮断器':'breaker','継電器':'relay','断路器':'disconnector','開閉器':'disconnector','閉鎖形開閉装置':'switchgear','過電流保護協調':'coordination','設計一次エネルギー消費':'primary-energy','ワイヤレス電力伝送':'wpt','トンネルの電気設備':'tunnel','防災拠点建築物':'bosai-base','ビジネス街区の大規模再開発計画':'redevelopment','賃貸オフィスビルの改修':'stock','既存建築ストックの有効活用':'stock' },
+    1: { '地絡事故':'ground-fault','地絡方向継電器':'ground-fault','耐震':'seismic','電気自動車の充電設備':'ev-charge','LPWA':'lpwa','受変電設備':'substation','瞬停及び停電対策':'sag','BEMS':'bems','HEMS':'bems','動力設備':'power-equip','照明設備':'lighting','再生可能エネルギー':'renewables','固定価格買取制度（FIT）':'fit','余剰電力買取制度（2012年にFITに移行）':'fit','住宅用太陽光発電設備':'pv' },
+    0: { '各種二次電池（鉛、NaS、レドックスフロー、リチウムイオン、ニッケル水素）':'secondary-battery','絶縁監視装置':'ins-monitor','トップランナー方式':'top-runner','変圧器':'transformer','建築設備サブシステムに用いられる通信プロトコル（BACnet、LONTalk、Modbus、KNX、DALI etc）':'bacnet','建築物のロングライフ化':'stock','ZEB、Nearly ZEB':'zeb','系統連系':'grid-connect','スマートメータ':'smart-meter','Aルート、Bルート':'smart-meter','放送サービス':'broadcast','無停電電源装置（UPS）':'ups','架空電線路、地中電線路':'lines','コージェネレーションシステム':'cgs','ピークカット運転、ベースロード運転、負荷追従運転':'peak-cut','中性線':'neutral','感電のメカニズム、感電対策':'shock','TN系統、TT系統、IT系統':'tn-tt-it','データセンタ':'datacenter','高齢者向け設備':'universal','エネルギー使用の合理化':'energy-law','絶縁劣化診断':'ins-diag','直流機器':'dc','CO2削減':'decarbon','排ガス及び空気浄化技術':'exhaust','ユニバーサルデザインの要素（原則）':'universal','電圧計、電流計、電力計':'meters','電力需要設備の検査':'inspection','電気設備技術基準':'gijutsu-kijun','完全固体電池':'solid-battery','空気電池':'air-battery','マイクログリッド':'microgrid','スマートグリッド':'smart-grid' }
+  },
+  hissu: {
+    8: { '人口減少':'population','働き手の払低':'engineer-shortage','自然災害の激甚化、頻発化':'disaster','安全性が懸念される社会インフラ':'infra-aging','老朽化、陳腐化が進む社会インフラ':'infra-aging' },
+    7: { 'エネルギーの作り方、使われ方':'energy-use','エンジニアリング問題':'engineering','ネットワークの構築':'network','ネットワークの制御':'network','エンジニアリング業務':'engineering','サプライチェーン':'supply-chain','サプライチェーンの脆弱性、再形成、実現':'supply-chain' },
+    6: { '働き方改革':'workstyle','リエンジニアリング問題':'engineering','多様な働き方':'workstyle','働く人の行動の変化':'workstyle','技術の進展と普及':'tech-choice','新しい技術':'tech-choice','成熟した技術':'tech-choice','技術得失':'tech-choice','企業規模':'tech-choice' },
+    5: { '仮想化':'virtualization','システムのブラックボックス':'virtualization','モビリティ社会':'mobility','電気自動車（EV）':'mobility' },
+    4: { '技術者不足':'engineer-shortage','遠隔医療':'telemedicine' },
+    3: { 'Society5.0':'society5','IoE社会':'society5','インフラシステム':'infra-aging','BCP':'bcp' },
+    2: { 'Society5.0':'society5','サプライチェーンマネジメント':'supply-chain','新たな循環型社会の構築':'circular','地球温暖化':'warming','温室効果ガス':'warming','再生可能エネルギー':'renewables','原子力発電所':'nuclear','東日本大震災':'nuclear','資源の3R':'circular' },
+    1: { 'SDGs（17の持続可能な開発目標）':'sdgs','人口減少時代':'population' }
+  }
+};
